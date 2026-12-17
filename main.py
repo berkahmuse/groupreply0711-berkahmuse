@@ -1,3 +1,4 @@
+# Entry: next reply, trailer voice only. Deterministic; writes /output/entry.txt.
 import os
 
 PARTS = ['New', 'rule:', 'whoever', 'types', 'next', 'must', 'voice-note', 'their', 'argument', 'in', 'a', 'movie-trailer', 'voice.', 'Choose', 'wisely.']
