@@ -6,8 +6,8 @@ PARTS = ['New', 'rule:', 'whoever', 'types', 'next', 'must', 'voice-note', 'thei
 
 
 def render() -> str:
-    text = " ".join(PARTS)
-    return text.strip()
+    sentence = " ".join(PARTS)
+    return sentence.strip("\n")
 
 
 if __name__ == "__main__":
